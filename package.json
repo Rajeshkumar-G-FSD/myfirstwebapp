@@ -1,0 +1,28 @@
+
+Dispatcher io
+
+fun main() = runblocking{
+
+Launch(Dispatcher.IO)
+
+{
+//call network , DB data handling
+
+}
+
+Dispatcher Main 
+
+CorountunScope(Dispater.Main).launch{
+
+Bindig.text = "Hello world!!!"
+
+Val result =  withContext(Dispatcher.IO){
+   
+//APi calling 
+
+  fetchData()
+}
+Bindig.text = "Hello world!!!"+result
+
+
+}
